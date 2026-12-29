@@ -9,7 +9,7 @@
 Exploring AI, Machine Learning, Deep Learning, Quantitative Finance , and Cybersecurity. I enjoy building things, understanding how intelligent systems work, and experimenting with emerging technologies. Currently learning, building, and breaking things to understand them better.
 
 
-Studying at **IIT Madras** and **Maharaja Agrasen College**.
+Studying at **IIT Madras** 
 
 
 ---
