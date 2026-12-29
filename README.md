@@ -1,6 +1,6 @@
 <h1 align="center">Payal</h1>
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2F81F7&center=true&vCenter=true&width=550&lines=Data+Science+%26+Machine+Learning;Cybersecurity+%7C+Quantitative+Finance;" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2F81F7&center=true&vCenter=true&width=550&lines=Data+Science+%26+Machine+Learning;Cybersecurity;" alt="Typing SVG" />
 </p>
 
 ---
